@@ -114,6 +114,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 
 ### Security Tools
 
+- [AnnexSeal](https://github.com/AnnexSeal/annexseal) - Offline browser-local, CLI & GitHub Action tool for EU CRA / BSI TR-03183-2 v2.1.0 & US FDA 510(k) SBOM validation, CycloneDX JSON/XML & SPDX Tag-Value to 1.6/3.0.1 conversion, release diff/merge, offline CISA KEV VEX triage, and Ed25519-signed Annex VII archiving.
 - [AIsbom](https://github.com/Lab700xOrg/aisbom) - CLI that scans AI models for malware and license risks and generates CycloneDX SBOMs.
 - [bomber](https://github.com/devops-kung-fu/bomber) - bomber is an application that scans SBoMs for security vulnerabilities.
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
