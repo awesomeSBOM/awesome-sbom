@@ -33,6 +33,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 |Tool|Build SBOM|Analyze SBOM|Edit SBOM|View SBOM|Diff SBOM|Import SBOM|Translate SBOM|Merge SBOM|Integrate with Other Tools|
 |----|:--------:|:----------:|:-------:|:-------:|:-------:|:---------:|:------------:|:--------:|:------------------------:|
 |[AIsbom](https://github.com/Lab700xOrg/aisbom) | CycloneDX | | | | | | | | |
+|[destiny-verify & SBOM Auditor](https://github.com/karany97/destiny) | | CycloneDX | | CycloneDX | | | | | MCP |
 |AnthonyHarrison [SBOM4Python](https://pypi.org/project/sbom4python/)|CycloneDX,SPDX |
 |AnthonyHarrison [SBOM4Rust](https://pypi.org/project/sbom4rust/)|CycloneDX,SPDX|
 |AnthonyHarrison [SBOM4Files](https://pypi.org/project/sbom4files/)|CycloneDX,SPDX|
@@ -119,6 +120,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
 - [parlay](https://github.com/snyk/parlay) - Enrich SBOMs with data from third party services
+- [destiny-verify](https://github.com/karany97/destiny) - MIT CycloneDX 1.6 SBOM / EU CRA release verification CLI, zero-dependency Python stdlib MCP server (`destiny-mcp`), and [zero-upload browser SBOM auditor](https://nandai.org/tools/sbom-cra-auditor).
 
 ## Articles and Blogs
 
