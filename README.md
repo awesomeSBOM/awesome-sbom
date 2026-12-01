@@ -119,6 +119,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
 - [parlay](https://github.com/snyk/parlay) - Enrich SBOMs with data from third party services
+- [vciy-action](https://github.com/VoxellInc/vciy-action) - GitHub Action and MCP gate that audits CycloneDX VEX (1.4-1.6), OpenVEX, and CSAF documents against live CISA KEV and NVD receipts ([vciy.com/vex](https://vciy.com/vex)).
 
 ## Articles and Blogs
 
@@ -168,6 +169,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 
 ## Benchmarks
 - [SBOM Benchmark](https://sbombenchmark.dev) Quickly evaluate SBOM for quality, compliance and errors.
+- [Multi-Authority CVE & VEX Conflict Benchmark](https://vciy.com/scoreboard) Open CC-BY-4.0 dataset and Go scanner measuring CNA-vs-NVD CVSS conflicts and 2026 NVD lag across 404,000+ CVEs ([GitHub](https://github.com/VoxellInc/cve-conflict-benchmark)).
 
 
 
