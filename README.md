@@ -92,6 +92,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [Interlynk SBOM Grep](https://github.com/interlynk-io/sbomgr)
 - [Interlynk SBOM Find and Pull](https://github.com/interlynk.io/sbomex)
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker)
+- [OSV Supply Chain Vulnerabilities MCP](https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp) - Open-source MCP server querying Google OSV.dev for SBOM package vulnerabilities, batch audits, commit SHA lookups, and fixed version upgrades
 
 ## CycloneDX
 
