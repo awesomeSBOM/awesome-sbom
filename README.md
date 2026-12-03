@@ -54,6 +54,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 |[Kubernetes SBOM Tool](https://sigs.k8s.io/bom)|SPDX|
 |Microsoft [SBOM tool](https://github.com/microsoft/sbom-tool)|SPDX|
 |OSS Review Toolkit [ORT](https://github.com/oss-review-toolkit/ort)|CycloneDX,SPDX |
+|[Osty](https://github.com/osty-dev/osty)| |CycloneDX,SPDX| | | | | | |CycloneDX,SPDX|
 |scm-rs [sbom-cli](https://github.com/scm-rs/csaf-walker)| | CycloneDX,SPDX | | CycloneDX,SPDX | | | | | CycloneDX,SPDX
 |[Syft](https://github.com/anchore/syft)|CycloneDX,SPDX|CycloneDX,SPDX| |CycloneDX,SPDX|
 |Snyk SBOM [API](https://docs.snyk.io/snyk-api-info) & [CLI](https://docs.snyk.io/snyk-cli)|CycloneDX,SPDX|
@@ -118,6 +119,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [bomber](https://github.com/devops-kung-fu/bomber) - bomber is an application that scans SBoMs for security vulnerabilities.
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
+- [Osty](https://github.com/osty-dev/osty) - Apache 2.0 supply-chain firewall CLI (`osty`) and Linux runtime lineage sensor (`osty-sensor`) that reconcile CycloneDX and SPDX SBOMs against live workloads, verify distro CVE backports, and emit Ed25519 build attestations.
 - [parlay](https://github.com/snyk/parlay) - Enrich SBOMs with data from third party services
 
 ## Articles and Blogs
@@ -167,6 +169,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [DaBOM Podcast](https://dabom.show/)
 
 ## Benchmarks
+- [Osty Supply-Chain Benchmark](https://github.com/osty-dev/supply-chain-benchmark) - Open 15-scenario adversarial Go benchmark and TLA+ proof suite testing SBOM builder-stage noise, distro CVE backport false positives, and runtime lineage drift.
 - [SBOM Benchmark](https://sbombenchmark.dev) Quickly evaluate SBOM for quality, compliance and errors.
 
 
