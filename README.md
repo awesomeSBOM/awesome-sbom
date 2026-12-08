@@ -33,6 +33,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 |Tool|Build SBOM|Analyze SBOM|Edit SBOM|View SBOM|Diff SBOM|Import SBOM|Translate SBOM|Merge SBOM|Integrate with Other Tools|
 |----|:--------:|:----------:|:-------:|:-------:|:-------:|:---------:|:------------:|:--------:|:------------------------:|
 |[AIsbom](https://github.com/Lab700xOrg/aisbom) | CycloneDX | | | | | | | | |
+|[shipvet](https://github.com/bradley0710/shipvet) | CycloneDX | CycloneDX | | | | | | | CycloneDX |
 |AnthonyHarrison [SBOM4Python](https://pypi.org/project/sbom4python/)|CycloneDX,SPDX |
 |AnthonyHarrison [SBOM4Rust](https://pypi.org/project/sbom4rust/)|CycloneDX,SPDX|
 |AnthonyHarrison [SBOM4Files](https://pypi.org/project/sbom4files/)|CycloneDX,SPDX|
@@ -118,6 +119,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [bomber](https://github.com/devops-kung-fu/bomber) - bomber is an application that scans SBoMs for security vulnerabilities.
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
+- [shipvet](https://github.com/bradley0710/shipvet) - Zero-dependency local-first CLI, GitHub Action, and 10-tool MCP server for copyleft license auditing and CycloneDX 1.5 JSON SBOM generation across npm, pnpm, yarn, Python, Rust, and Go.
 - [parlay](https://github.com/snyk/parlay) - Enrich SBOMs with data from third party services
 
 ## Articles and Blogs
