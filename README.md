@@ -119,6 +119,8 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
 - [parlay](https://github.com/snyk/parlay) - Enrich SBOMs with data from third party services
+- [sbom-diff](https://github.com/HailBytes/sbom-diff) - Diff two CycloneDX or SPDX SBOMs and report added, removed and upgraded dependencies and newly introduced CVEs.
+- [sbom-scan-action](https://github.com/HailBytes/sbom-scan-action) - GitHub Action that scans CycloneDX/SPDX SBOMs against OSV, CISA KEV and EPSS, uploads SARIF and gates releases.
 
 ## Articles and Blogs
 
