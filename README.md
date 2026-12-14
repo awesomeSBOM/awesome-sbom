@@ -117,7 +117,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 
 - [AIsbom](https://github.com/Lab700xOrg/aisbom) - CLI that scans AI models for malware and license risks and generates CycloneDX SBOMs.
 - [bomber](https://github.com/devops-kung-fu/bomber) - bomber is an application that scans SBoMs for security vulnerabilities.
-- [CRAForge](https://craforge.eu) - EU-hosted Cyber Resilience Act (CRA) SBOM & VEX workbench with a free zero-signup CycloneDX 1.5/1.6 and SPDX 2.3/3.0.1 validator against BSI TR-03183-2 v2.1.0, OSV/CISA KEV/ENISA EUVD triage, and hosted MCP endpoint.
+- [CRAForge](https://craforge.eu) - EU-hosted Cyber Resilience Act (CRA) SBOM & VEX workbench with a free zero-signup web validator, MIT-licensed CLI (`@craforge/cli`) and [GitHub Action](https://github.com/Auton-at/craforge-gate) validating CycloneDX 1.5/1.6 and SPDX 2.3/3.0.1 against BSI TR-03183-2 v2.1.0, OSV/CISA KEV/ENISA EUVD triage, and hosted MCP endpoint.
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
 - [parlay](https://github.com/snyk/parlay) - Enrich SBOMs with data from third party services
