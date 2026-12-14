@@ -119,7 +119,8 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
 - [parlay](https://github.com/snyk/parlay) - Enrich SBOMs with data from third party services
-
+- [AI TrustBOM](https://github.com/resolveinterim/aitrustbom-releases) - CLI that records the AI providers, models and tools found in a Git repository, with file and line evidence, and can export a CycloneDX 1.6 BOM. Proprietary, free tier.
+  
 ## Articles and Blogs
 
 - [Software Bill Of Materials: Formats, Use Cases, and Tools](https://fossa.com/blog/software-bill-of-materials-formats-use-cases-tools/)
