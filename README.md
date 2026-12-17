@@ -115,6 +115,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 ### Security Tools
 
 - [AIsbom](https://github.com/Lab700xOrg/aisbom) - CLI that scans AI models for malware and license risks and generates CycloneDX SBOMs.
+- [Augelith SBOM scan](https://github.com/augelith/sbom-scan-action) - GitHub Action and CLI that checks a CycloneDX or SPDX SBOM for known vulnerabilities (OSV.dev) and actively exploited ones (CISA KEV); the SBOM stays in the runner.
 - [bomber](https://github.com/devops-kung-fu/bomber) - bomber is an application that scans SBoMs for security vulnerabilities.
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
