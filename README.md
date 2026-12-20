@@ -119,6 +119,8 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
 - [parlay](https://github.com/snyk/parlay) - Enrich SBOMs with data from third party services
+- [SBOM Vulnerability Scanner](https://github.com/masahiroid/sbom-vulnerability-scanner) - Generate and explore CycloneDX and SPDX SBOMs in VS Code and scan workspace dependencies for known vulnerabilities.
+- [SecuLens](https://github.com/masahiroid/seculens) - Match SBOM components to vulnerabilities, check license policies and export findings as Word reports.
 
 ## Articles and Blogs
 
