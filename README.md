@@ -67,6 +67,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 |[Trivy](https://github.com/aquasecurity/trivy)|CycloneDX,SPDX|CycloneDX,SPDX| |CycloneDX,SPDX|
 |[DeepSCA](https://tools.deepbits.com)|CycloneDX|CycloneDX||CyclondeDX||CyclondeDX|||CyclondeDX|
 |[Meta Package Manager](https://github.com/kdeldycke/meta-package-manager#readme)|CycloneDX,SPDX|||||||||
+|[VeriSBOM](https://github.com/karimdjermoun-svg/verisbom-cli)| |CycloneDX, SPDX| | | | | | |GitHub Action, MCP|
 
 ### Repositories
 
@@ -119,6 +120,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
 - [parlay](https://github.com/snyk/parlay) - Enrich SBOMs with data from third party services
+- [VeriSBOM](https://github.com/karimdjermoun-svg/verisbom-cli) - MIT-licensed CLI, GitHub Action, and MCP server for EU CRA SBOM, CISA KEV, and license clearance checks.
 
 ## Articles and Blogs
 
