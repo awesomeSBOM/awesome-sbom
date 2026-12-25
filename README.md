@@ -46,6 +46,8 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 |[CycloneDX Maven Plugin](https://github.com/CycloneDX/cyclonedx-maven-plugin)|CycloneDX|
 |[CycloneDX CLI tool](https://github.com/CycloneDX/cyclonedx-cli)| | |CycloneDX| |CycloneDX| |CycloneDX,SPDX|CycloneDX|
 |CycloneDX [cdxgen](https://github.com/CycloneDX/cdxgen)|CycloneDX| | | | | | | |CycloneDX|
+|[CRAGate](https://github.com/folkkey/eu-cra-sbom-openvex-toolkit)|CycloneDX|CycloneDX,SPDX| |CycloneDX,SPDX| | | | |CycloneDX,SPDX|
+|[ExploitFirst SBOM Guard](https://github.com/folkkey/exploitfirst-sbom-guard)| |CycloneDX,SPDX| | | | | | |CycloneDX,SPDX|
 |Interlynk [SBOM Assembler](https://github.com/interlynk-io/sbomasm)|CycloneDX,SPDX| | | | | | |CycloneDX,SPDX|CycloneDX,SPDX|
 |Interlynk [SBOM Quality Score](https://github.com/interlynk-io/sbomqs)| |CycloneDX,SPDX| |CycloneDX,SPDX| | | | |CycloneDX,SPDX|
 |Interlynk [SBOM Grep](https://github.com/interlynk-io/sbomgr)| |CycloneDX,SPDX||CycloneDX,SPDX|||||CycloneDX,SPDX|
@@ -115,6 +117,8 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 ### Security Tools
 
 - [AIsbom](https://github.com/Lab700xOrg/aisbom) - CLI that scans AI models for malware and license risks and generates CycloneDX SBOMs.
+- [CRAGate (EU CRA SBOM & OpenVEX/CSAF Gate)](https://github.com/folkkey/eu-cra-sbom-openvex-toolkit) - Zero-dependency GitHub Action and browser-local studio for EU Cyber Resilience Act (CRA) CycloneDX/SPDX SBOM checks, OpenVEX v0.2.0, and OASIS CSAF 2.0 `csaf_vex` exports.
+- [ExploitFirst SBOM Guard](https://github.com/folkkey/exploitfirst-sbom-guard) - Zero-dependency GitHub Action & CLI that scans CycloneDX/SPDX SBOMs and manifests against CISA KEV, FIRST EPSS, and OSV fixed versions with SARIF 2.1.0 Code Scanning export.
 - [bomber](https://github.com/devops-kung-fu/bomber) - bomber is an application that scans SBoMs for security vulnerabilities.
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
