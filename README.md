@@ -119,6 +119,8 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
 - [parlay](https://github.com/snyk/parlay) - Enrich SBOMs with data from third party services
+- [Neuramance SBOM CVE Policy Action](https://github.com/NeuramanceHQ/sbom-cve-policy-action) - Zero-dependency Node 24 GitHub Action using a freestanding Wasm64 policy kernel to gate CycloneDX/SPDX SBOMs against OSV CVEs and SPDX license policies with SARIF 2.1.0 output.
+- [Neuramance SBOM Guard (VS Code)](https://github.com/NeuramanceHQ/vscode-sbom-guard) - Zero-login local VS Code / OpenVSX extension for inline OSV CVE diagnostics, CycloneDX 1.5 export, and SPDX policy gating powered by a freestanding Wasm64 kernel.
 
 ## Articles and Blogs
 
