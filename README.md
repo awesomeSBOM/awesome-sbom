@@ -119,6 +119,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
 - [parlay](https://github.com/snyk/parlay) - Enrich SBOMs with data from third party services
+-  [CRAKEV](https://github.com/tanssor/crakev-action) - GitHub Action and web auditor that checks CycloneDX, SPDX, and package-lock.json SBOMs against BSI TR-03183-2 minimum fields and exact PURL/version OSV.dev x CISA KEV matches, with an EU CRA Article 14 ENISA draft calculator.
 
 ## Articles and Blogs
 
