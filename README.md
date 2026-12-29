@@ -119,6 +119,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
 - [parlay](https://github.com/snyk/parlay) - Enrich SBOMs with data from third party services
+- [qnsqy-cbom](https://github.com/quantumsequrity/qnsqy-cbom) - Offline scanner that lists the cryptography of servers, container images, source code and compiled programs, and adds it to a CycloneDX or SPDX SBOM.
 
 ## Articles and Blogs
 
