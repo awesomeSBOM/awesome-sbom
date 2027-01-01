@@ -150,6 +150,7 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [When will SBOMs finally benefit the federal government’s software supply chain?](https://federalnewsnetwork.com/commentary/2022/10/when-will-sboms-finally-benefit-the-federal-governments-software-supply-chain/)
 - [Are SBOMs good enough for government work?](https://www.chainguard.dev/unchained/are-sboms-good-enough-for-government-work)
 - [Not All SBOMs Are Created Equal](https://www.chainguard.dev/unchained/not-all-sboms-are-created-equal)
+- [CRA-600 SBOM Census: Empirical Measurement of SBOM Signals in 600 Public GitHub Repositories](https://liebreichsoftware.com/studien/cra-sbom-census-600/) - Observation-level study and downloadable CSV/JSON dataset of SBOM file paths and CI workflow signals across 600 star-ranked repositories.
 
 ## Videos
 
