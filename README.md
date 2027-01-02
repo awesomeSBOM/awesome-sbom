@@ -119,6 +119,8 @@ From [Wikipedia](https://en.wikipedia.org/wiki/Software_bill_of_materials):
 - [NTIA Conformance Checker](https://github.com/spdx/ntia-conformance-checker) - Check SPDX SBOM for NTIA minimum elements
 - [sbom-scorecard](https://github.com/eBay/sbom-scorecard) - Generate a score for your sbom to understand if it will actually be useful.
 - [parlay](https://github.com/snyk/parlay) - Enrich SBOMs with data from third party services
+- [Presencis Audit](https://github.com/Presencis-com/audit-action) - Zero-egress local CLI (`npx @presencis/audit`) and GitHub Action for EU CRA SBOM readiness, post-quantum CBOM, IAM, firewall, and secret audits with JSON/SARIF output.
+- [Presencis EU CRA SBOM & PQC CBOM Action](https://github.com/Presencis-com/eu-cra-sbom-action) - Deterministic EU CRA SBOM rubric, NIST FIPS 203/204/205 PQC CBOM, and VSBOM ratchet CI gate.
 
 ## Articles and Blogs
 
